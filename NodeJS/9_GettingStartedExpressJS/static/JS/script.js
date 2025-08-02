@@ -1,0 +1,1 @@
+console.log('This is a test message'); // Outputs: This is a test message
